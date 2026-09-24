@@ -14,11 +14,17 @@
 
  用户端 + 师傅端 + 管理端
 
- # 软件截图
+ # 用户端
 
 ![extending-a-theme](/01.png)
 ![extending-a-theme](/02.png)
+
+# 陪诊师端
+
 ![extending-a-theme](/03.png)
+
+# 管理后台
+
 ![extending-a-theme](/04.png)
 ![extending-a-theme](/05.png)
 ![extending-a-theme](/06.png)
